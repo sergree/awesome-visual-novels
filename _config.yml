@@ -1,1 +1,6 @@
 theme: jekyll-theme-cayman
+url: https://sergree.github.io
+baseurl: /awesome-visual-novels
+description: A personal guide to visual novels for Android, Steam Deck and Windows, with kamige recommendations, fan translations and tips for getting games to run.
+titles_from_headings:
+  strip_title: true
